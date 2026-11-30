@@ -1,0 +1,13 @@
+{
+  "name": "265jobs-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "265Jobs Bridge Malawi recruitment platform",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@netlify/functions": "^3.0.0",
+    "openai": "^4.80.0"
+  }
+}
